@@ -1,11 +1,226 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="Styles/style.css">
+    <script src="https://kit.fontawesome.com/fe55e1ead5.js" crossorigin="anonymous"></script>
+
 </head>
-<body>
-    
+
+<body class="open-sans-font">
+    <header class="background-clr">
+        <nav>
+            <div class="nav-name">
+                <h2>Ma<span class="highlight">r</span>y</h2>
+            </div>
+            <div class="nav-links">
+                <ul>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <button class="btn">Hire Me</button>
+                </ul>
+            </div>
+        </nav>
+        <div class="banner">
+            <div class="banner-content">
+                <h4 class="banner-greet">Hi, I am</h4>
+                <h1 class="banner-name">Mary Hardy</h1>
+                <p class="banner-des">Shot what able cold new see hold.Friendly as an betrayed formerly<br>he. Morning
+                    because as to society behaved moments.</p>
+                <button class="btn"><i class="fa-solid fa-download"></i> Download CV</button>
+                <button class="btn"><i class="fa-solid fa-phone"></i> Contact</button>
+            </div>
+            <img class="banner-img" src="images/hardy.png" alt="">
+        </div>
+    </header>
+    <main>
+        <section class="about background-clr">
+            <div class="about-main">
+                <h3 class="section-title">About Me</h3>
+                <p class="section-des">I, m a designer & developer with a passion for web design. I enjoy developing
+                    simple,
+                    clean and slick websites that provide real value to the end user. Thousands of clients have procured
+                    exceptional resulfs while working with me. Delivering work within time and budget which meets
+                    clients
+                    requirements in our mata.</p>
+
+                <div class="intro">
+                    <div class="intros">
+                        <div class="intro-title">Name :</div>
+                        <div class="intro-des">Mary Hardy</div>
+                    </div>
+
+                    <div class="intros">
+                        <div class="intro-title">Email :</div>
+                        <div class="intro-des">sample@gmail.com</div>
+                    </div>
+
+                    <div class="intros">
+                        <div class="intro-title">Date of Birth :</div>
+                        <div class="intro-des">27 Aug 2002</div>
+                    </div>
+
+                    <div class="intros">
+                        <div class="intro-title">From :</div>
+                        <div class="intro-des">Dhaka, Bangladesh</div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="works">
+            <h3 class="section-title">What I Do</h3>
+            <p class="section-des">I have more than 10 years experience building software for clients all over the
+                world. Below is a quick overview of my main technical skill sets and technologies i use. Want to find
+                out more about my experience? Check out my online resume and project portfolio.</p>
+
+            <div class="work">
+                <div class="sector">
+                    <div class="work-img">
+                        <img src="images/icons/js.png" alt="">
+                    </div>
+                    <div class="work-title">
+                        <h4>Vanilla JavaScript</h4>
+                    </div>
+                    <div class="work-des">
+                        <p>List skill/technologies here. You can change the icon above to any of the 1500+ FontAwesome 5
+                            free icons available. Aenean commodo ligula eget dolor.</p>
+                    </div>
+                </div>
+                <div class="sector">
+                    <div class="work-img">
+                        <img src="images/icons/react.png" alt="">
+                    </div>
+                    <div class="work-title">
+                        <h4>React</h4>
+                    </div>
+                    <div class="work-des">
+                        <p>List skill/technologies here. You can change the icon above to any of the 1500+ FontAwesome 5
+                            free icons available. Aenean commodo ligula eget dolor.</p>
+                    </div>
+                </div>
+                <div class="sector">
+                    <div class="work-img">
+                        <img src="images/icons/nodejs.png" alt="">
+                    </div>
+                    <div class="work-title">
+                        <h4>Node.js</h4>
+                    </div>
+                    <div class="work-des">
+                        <p>List skill/technologies here. You can change the icon above to any of the 1500+ FontAwesome 5
+                            free icons available. Aenean commodo ligula eget dolor.</p>
+                    </div>
+                </div>
+                <div class="sector">
+                    <div class="work-img">
+                        <img src="images/icons/mongo.png" alt="">
+                    </div>
+                    <div class="work-title">
+                        <h4>MongoDB</h4>
+                    </div>
+                    <div class="work-des">
+                        <p>List skill/technologies here. You can change the icon above to any of the 1500+ FontAwesome 5
+                            free icons available. Aenean commodo ligula eget dolor.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="summary-resume">
+            <h3 class="section-title">A summary of My Resume</h3>
+            <div class="resume-container">
+                <!-- .resume-column*2>h3.column-title+.experice*3>h5.experience-title+h5.experience-subtitle+p.experience-des -->
+
+                <div class="resume-column">
+                    <h3 class="column-title">Education</h3>
+                    <div class="experice">
+                        <h5 class="experience-title">Master in Computer Engineering</h5>
+                        <h5 class="experience-subtitle">Harvard University / 2015 - 2017</h5>
+                        <p class="experience-des">List skill/technologies here. You can change the icon above
+                            to any of the 1500+ FontAwesome 5 free icons available. Aenean commodo ligula eget dolor.
+                        </p>
+                    </div>
+                    <hr>
+                    <div class="experice">
+                        <h5 class="experience-title">Master in Computer Engineering</h5>
+                        <h5 class="experience-subtitle">Harvard University / 2015 - 2017</h5>
+                        <p class="experience-des">List skill/technologies here. You can change the icon above
+                            to any of the 1500+ FontAwesome 5 free icons available. Aenean commodo ligula eget dolor.
+                        </p>
+                    </div>
+                    <hr>
+                    <div class="experice">
+                        <h5 class="experience-title">Master in Computer Engineering</h5>
+                        <h5 class="experience-subtitle">Harvard University / 2015 - 2017</h5>
+                        <p class="experience-des">List skill/technologies here. You can change the icon above
+                            to any of the 1500+ FontAwesome 5 free icons available. Aenean commodo ligula eget dolor.
+                        </p>
+                    </div>
+                </div>
+                <div class="resume-column">
+                    <h3 class="column-title">My Experience</h3>
+                    <div class="experice">
+                        <h5 class="experience-title">Sr. Font End Developer</h5>
+                        <h5 class="experience-subtitle">Sr. Font End Developer</h5>
+                        <p class="experience-des">List skill/technologies here. You can change the icon above
+                            to any of the 1500+ FontAwesome 5 free icons available. Aenean commodo ligula eget dolor.
+                        </p>
+                    </div>
+                    <hr>
+                    <div class="experice">
+                        <h5 class="experience-title">Sr. Font End Developer</h5>
+                        <h5 class="experience-subtitle">Sr. Font End Developer</h5>
+                        <p class="experience-des">List skill/technologies here. You can change the icon above
+                            to any of the 1500+ FontAwesome 5 free icons available. Aenean commodo ligula eget dolor.
+                        </p>
+                    </div>
+                    <hr>
+                    <div class="experice">
+                        <h5 class="experience-title">Sr. Font End Developer</h5>
+                        <h5 class="experience-subtitle">Sr. Font End Developer</h5>
+                        <p class="experience-des">List skill/technologies here. You can change the icon above
+                            to any of the 1500+ FontAwesome 5 free icons available. Aenean commodo ligula eget dolor.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="resume-btn">
+                <button class="btn"><i class="fa-solid fa-download"></i> Download CV</button>
+            </div>
+        </section>
+
+    </main>
+    <footer class="background-clr">
+        <div class="footer-column">
+            <div class="footer-title">
+                <h3>Lets Connect</h3>
+            </div>
+            <p>Please fill out the form on this section to contact with me or call between 9:00 A.M and 8.00 P.M ET,
+                Monday through Friday.</p>
+            <div class="icons">
+                <a href=""><img src="images/icons/facebook.png" alt=""></a>
+                <a href=""><img src="images/icons/insta.png" alt=""></a>
+                <a href=""><img src="images/icons/twitter.png" alt=""></a>
+            </div>
+        </div>
+        <div class="footer-column">
+            <h3 class="footer-title">Let’s Message me</h3>
+            <form action="">
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Your Email">
+                <textarea name="" id="" rows="4" cols="30">Your Massage</textarea>
+                <button class="btn resume-btn" type="submit">Submit</button>
+            </form>
+        </div>
+    </footer>
 </body>
+
 </html>
