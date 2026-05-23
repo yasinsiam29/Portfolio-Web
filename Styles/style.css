@@ -238,3 +238,93 @@ main {
     color: #757575;
     text-align: center;
 }
+
+/* Media for phone */
+
+@media screen and (max-width: 576px) {
+
+    body {
+        margin: 0;
+    }
+
+    .work , .resume-container, .intro, nav, .banner {
+        flex-direction: column;
+    }
+
+    header {
+        background-image: none;
+    }
+
+    .banner img {
+        width: 100%;
+    } 
+
+    .banner button {
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    nav, .banner {
+        margin: 0;
+    }
+
+    .intro {
+        margin-top: 30px;
+    }
+
+    .about {
+        padding: 20px;
+    }
+
+    footer {
+        flex-direction: column;
+        padding: 10px;
+        gap: 0;
+    }
+
+    .footer-column {
+        width: 90%;
+    }
+}
+
+/* Media for tablet */
+
+@media screen and (min-width: 576px) and (max-width: 990px) {
+    header {
+        background-image: none;
+    }
+
+    .work, .intro {
+        display: grid;
+        gap: 20px;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about {
+        padding: 30px;
+    }
+
+    footer {
+        padding: 20px;
+    }
+
+    nav, .banner {
+        margin: 0;
+    }
+
+    .banner button {
+        margin-bottom: 10px;
+    }
+
+    .banner {
+        flex-direction: column-reverse;
+    }
+
+    .resume-container {
+        flex-direction: column;
+    }
+
+    .column-title {
+        text-decoration: underline;
+    }
+}
